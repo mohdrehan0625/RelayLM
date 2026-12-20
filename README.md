@@ -122,4 +122,4 @@ Load the `extension/` folder as an unpacked extension in your Chromium-based bro
 - `POST /handoff`: Creates a handoff session (`HandoffCreateResponse`).
 - `POST /handoff/ingest`: Partitions a pasted transcript into topic capsules (`201 Created`).
 - `GET /handoff/{handoff_id}/topics`: Lists available topic keys for a handoff.
-- `GET /handoff/{handoff_id}?topic=...`: Retrieves a handoff session, optionally scoped to one topic. 
+- `GET /handoff/{handoff_id}?topic=...`: Retrieves a handoff session, optionally scoped to one topic.
