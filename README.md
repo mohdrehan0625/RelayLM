@@ -13,6 +13,7 @@ RelayLM is a full-stack prompt engineering, document-context, and cross-model ha
 
 ## Architecture & Folder Structure
 
+```
 relaylm/
 ├── backend/
 │   ├── app/
@@ -59,9 +60,11 @@ relaylm/
 │   ├── next-env.d.ts
 │   ├── package-lock.json
 │   ├── package.json
+│   ├── README.md
 │   └── tsconfig.json
 ├── .gitignore
 └── README.md
+```
 
 ## Quick Start
 
