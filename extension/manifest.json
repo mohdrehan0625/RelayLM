@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "RelayLM",
+  "version": "0.1.0",
+  "description": "Open a RelayLM preview from supported AI chat pages.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://chatgpt.com/*",
+    "https://claude.ai/*",
+    "https://gemini.google.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://claude.ai/*",
+        "https://gemini.google.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "RelayLM settings"
+  }
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RelayLM settings</title>
+    <style>
+      body { box-sizing: border-box; width: 300px; margin: 0; padding: 18px; color: #172033; font: 14px/1.45 system-ui, sans-serif; }
+      h1 { margin: 0 0 14px; font-size: 19px; }
+      label { display: grid; gap: 5px; margin: 12px 0; font-weight: 600; }
+      input, select, button { box-sizing: border-box; width: 100%; padding: 9px; border: 1px solid #cbd5e1; border-radius: 6px; font: inherit; }
+      button { margin-top: 6px; border: 0; background: #3156d3; color: white; cursor: pointer; font-weight: 600; }
+      #status { min-height: 1.4em; margin: 8px 0 0; color: #17613a; }
+    </style>
+  </head>
+  <body>
+    <h1>RelayLM settings</h1>
+    <form id="settings-form">
+      <label>
+        Backend URL
+        <input id="backend-url" type="url" required placeholder="http://localhost:8000">
+      </label>
+      <label>
+        Default target
+        <select id="target-model">
+          <option value="openai">OpenAI</option>
+          <option value="anthropic">Anthropic</option>
+          <option value="gemini">Gemini</option>
+        </select>
+      </label>
+      <label>
+        Reasoning effort
+        <select id="reasoning-effort">
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+        </select>
+      </label>
+      <button type="submit">Save settings</button>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+    <script src="popup.js"></script>
+  </body>
+</html>
