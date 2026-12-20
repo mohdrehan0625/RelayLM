@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+pypdf>=7.4.1
+python-multipart
+httpx
+openai
+anthropic
+google-genai
